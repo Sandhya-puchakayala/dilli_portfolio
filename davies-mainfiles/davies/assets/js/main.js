@@ -230,7 +230,7 @@
     $(function () {
         infiniteSlide();
         updateClock();
-        cursorTrail();
+        // cursorTrail();
         goTop();
         // settingColor();
         counterOdo();
