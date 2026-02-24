@@ -6371,7 +6371,7 @@ button.animate-btn::after,
     transform: translateX(0);
   }
   100% {
-    transform: translateX(-100%);
+    transform: translateX(-50%);
   }
 }
 
@@ -6399,14 +6399,14 @@ button.animate-btn::after,
   flex-direction: row !important;
   gap: 40px !important;
   align-items: center !important;
-  animation: marqueeScroll 30s linear infinite !important;
+  animation: marqueeScroll 60s linear infinite !important;
   will-change: transform !important;
   width: fit-content !important;
 }
 
 .tech-logo-item {
   flex: 0 0 auto !important;
-  min-width: 200px !important;
+  min-width: 240px !important;
   display: flex !important;
   white-space: normal !important;
 }
@@ -6416,8 +6416,8 @@ button.animate-btn::after,
   flex-direction: column !important;
   align-items: center !important;
   justify-content: center !important;
-  gap: 12px !important;
-  padding: 24px !important;
+  gap: 16px !important;
+  padding: 32px 24px !important;
   border-radius: 12px !important;
   background: rgba(255, 255, 255, 0.04) !important;
   border: 1px solid rgba(255, 255, 255, 0.08) !important;
@@ -6436,13 +6436,13 @@ button.animate-btn::after,
 }
 
 .tech-logo-card img {
-  width: 100px !important;
+  width: 140px !important;
   height: auto !important;
   object-fit: contain !important;
 }
 
 .tech-logo-name {
-  font-size: 14px !important;
+  font-size: 16px !important;
   font-weight: 500 !important;
   color: var(--white-64) !important;
   text-align: center !important;
@@ -6457,19 +6457,19 @@ button.animate-btn::after,
 @media (max-width: 768px) {
   .tech-logos-marquee {
     gap: 30px !important;
-    animation: marqueeScroll 25s linear infinite !important;
+    animation: marqueeScroll 50s linear infinite !important;
   }
   
   .tech-logo-item {
-    min-width: 160px !important;
+    min-width: 180px !important;
   }
   
   .tech-logo-card {
-    padding: 16px !important;
+    padding: 20px !important;
   }
   
   .tech-logo-card img {
-    width: 80px !important;
+    width: 110px !important;
   }
 }
 
