@@ -6365,6 +6365,114 @@ button.animate-btn::after,
   }
 }
 
+/* Tech Stack Marquee Animation */
+@keyframes marqueeScroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
+
+/* Tech Stack Horizontal Scrolling */
+.section-tech-stack {
+  overflow: visible !important;
+}
+
+.tech-stack-wrapper {
+  overflow: hidden !important;
+  padding: 0 !important;
+  width: 100% !important;
+  margin: 0 !important;
+}
+
+.tech-logos-scroll {
+  overflow: hidden !important;
+  padding: 40px 20px !important;
+  width: 100% !important;
+  position: relative !important;
+}
+
+.tech-logos-marquee {
+  display: flex !important;
+  flex-direction: row !important;
+  gap: 40px !important;
+  align-items: center !important;
+  animation: marqueeScroll 30s linear infinite !important;
+  will-change: transform !important;
+  width: fit-content !important;
+}
+
+.tech-logo-item {
+  flex: 0 0 auto !important;
+  min-width: 200px !important;
+  display: flex !important;
+  white-space: normal !important;
+}
+
+.tech-logo-card {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 12px !important;
+  padding: 24px !important;
+  border-radius: 12px !important;
+  background: rgba(255, 255, 255, 0.04) !important;
+  border: 1px solid rgba(255, 255, 255, 0.08) !important;
+  transition: all 0.3s ease !important;
+  cursor: default !important;
+  width: 100% !important;
+  height: auto !important;
+  white-space: normal !important;
+}
+
+.tech-logo-card:hover {
+  background: rgba(255, 255, 255, 0.08) !important;
+  border-color: rgba(255, 255, 255, 0.16) !important;
+  transform: translateY(-4px) !important;
+  animation-play-state: paused !important;
+}
+
+.tech-logo-card img {
+  width: 100px !important;
+  height: auto !important;
+  object-fit: contain !important;
+}
+
+.tech-logo-name {
+  font-size: 14px !important;
+  font-weight: 500 !important;
+  color: var(--white-64) !important;
+  text-align: center !important;
+  transition: color 0.3s ease !important;
+  margin: 0 !important;
+}
+
+.tech-logo-card:hover .tech-logo-name {
+  color: var(--white) !important;
+}
+
+@media (max-width: 768px) {
+  .tech-logos-marquee {
+    gap: 30px !important;
+    animation: marqueeScroll 25s linear infinite !important;
+  }
+  
+  .tech-logo-item {
+    min-width: 160px !important;
+  }
+  
+  .tech-logo-card {
+    padding: 16px !important;
+  }
+  
+  .tech-logo-card img {
+    width: 80px !important;
+  }
+}
+
 .wg-indicator {
   text-align: center;
 }
